@@ -1,6 +1,6 @@
 # hass-multiscrape-xfinity-gateway
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?category=Integration&repository=hass-multiscrape-xfinity-gateway&owner=pallemannen)
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=pallemannen&repository=hass-multiscrape-xfinity-gateway&category=integration)
 
 A Home Assistant integration for monitoring an Xfinity/Comcast Internet Gateway: connection status, uptime, IP addresses, DNS servers, and more.
 
@@ -12,9 +12,9 @@ This was developed with a gateway running in **bridge mode**. Support for **Wi-F
 
 ## Installation
 
-1. Install [multiscrape](https://github.com/danieldotnl/ha-multiscrape) via HACS (custom repository: `https://github.com/danieldotnl/ha-multiscrape`, category "Integration") if you don't already have it.
-2. Add this repository to HACS as a custom repository (category "Integration"), then install "Xfinity Gateway".
-3. Restart Home Assistant.
+1. Install [multiscrape](https://github.com/danieldotnl/ha-multiscrape) from the Marketplace (**Settings → Marketplace**, search for "multiscrape") if you don't already have it.
+2. In Home Assistant, go to **Settings → Marketplace** and select **Add from link** in the upper-right corner. Enter `https://github.com/pallemannen/hass-multiscrape-xfinity-gateway` and select **Add**. (This needs a GitHub account connected to the Marketplace, see [Custom repositories](https://www.home-assistant.io/integrations/marketplace/#custom-repositories).)
+3. Open "Xfinity Gateway" in the list, install it, and restart Home Assistant.
 4. Go to **Settings → Devices & Services → Add Integration**, search for "Xfinity Gateway", and fill in:
    - **Gateway IP address** (defaults to `10.0.0.1` - change it if yours is different)
    - **Device name** (defaults to `Xfinity Gateway` - change it if you want something else)
@@ -51,9 +51,9 @@ In bridge mode the gateway's own Wi-Fi is off, so the Wi-Fi switches and Wi-Fi M
 
 All of these are created automatically when you set up the integration - nothing extra to configure. Every entity is grouped under a single device (manufacturer/model/serial/version read from the gateway itself).
 
-## HACS
+## Home Assistant before 2026.11
 
-More info about HACS can be found at https://www.hacs.xyz/
+The Marketplace came with Home Assistant 2026.11, where it replaces HACS. On an older version, install this with [HACS](https://www.hacs.xyz/) instead.
 
 ## License
 
