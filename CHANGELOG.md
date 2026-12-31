@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.7.6] - 2026-12-31
+
+### Changed
+
+- The error for a missing multiscrape points to the Marketplace, which replaces HACS from Home Assistant 2026.11.
+- README: Installation with the Marketplace.
+
 ## [1.7.5] - 2026-11-27
 
 ### Fixed
